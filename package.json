@@ -8,7 +8,7 @@
   "main": "index.js",
   "repository": {
     "type": "git",
-    "url": "https://github.com/avst-perrygeorge/npm-release-demo"
+    "url": "https://github.com/perrygeorge/test-npm-package"
   },
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
